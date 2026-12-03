@@ -6,8 +6,10 @@
 👾 CyberSecurity Enthusiast
 
 📚 I’m regularly upgrading my Security Skills and Knowledge:
-- me on <a href="https://tryhackme.com/r/p/t3tsut3tsu">TryHackMe</a>
-<!--  - me on <a href="https://hackerlab.pro/profile">HackerLab</a> (ex Codeby games)
+
+<script src="https://tryhackme.com/badge/t/e3989f64e2474d27c48c233c8f04d95fb61ebb65e87ca94544fe00f8ecc8fc9a0a3f05ee7f4fa23566a30d0216c1948b?theme=dark"></script>
+<!-- - me on <a href="https://tryhackme.com/r/p/t3tsut3tsu">TryHackMe</a>
+ - me on <a href="https://hackerlab.pro/profile">HackerLab</a> (ex Codeby games)
 # - me on <a href="https://www.root-me.org/t3tsut3tsu?lang=ru#3dbebca9912ba815fc019f21e05bcaee">Root-me</a> -->
 
 ### Skills
